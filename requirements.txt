@@ -1,0 +1,6 @@
+faster-whisper==1.0.3
+requests==2.32.3
+# espeak-ng is a system dependency — install via:
+#   Windows: https://github.com/espeak-ng/espeak-ng/releases
+#   Linux:   sudo apt install espeak-ng
+#   macOS:   brew install espeak-ng
